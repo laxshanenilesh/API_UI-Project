@@ -1,0 +1,10 @@
+{
+  "product": {
+    "id": "1",
+    "name": "Samsung galaxy s6",
+    "category": "Phones"
+  },
+  "api": {
+    "cookie": "test"
+  }
+}
